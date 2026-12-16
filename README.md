@@ -117,6 +117,7 @@
 - [Excalidraw](https://github.com/excalidraw/excalidraw) 手绘风格的在线白板，画架构图与草图很方便。
 - [tldraw](https://github.com/tldraw/tldraw) 可嵌入的协作白板 SDK，交互体验流畅。
 - [Blender](https://github.com/blender/blender) 全流程开源三维创作套件，覆盖建模到渲染。
+- [sculta](https://github.com/wrong-nebula/sculta) 纯 Rust 的轻量 3D 建模引擎，为 AI Agent 提供 B-rep 建模与 MCP 服务。
 - [GIMP](https://github.com/GNOME/gimp) 开源位图图像编辑软件，插件扩展丰富。
 - [Inkscape](https://github.com/inkscape/inkscape) 专业级开源矢量图形编辑工具。
 - [Mermaid](https://github.com/mermaid-js/mermaid) 用文本语法绘制流程图与时序图并渲染成 SVG。
